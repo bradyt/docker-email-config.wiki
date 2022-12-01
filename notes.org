@@ -2,6 +2,6 @@ Notes to supplement information in Docker setup.
 
 Add multiple email addresses with:
 
-```
+#+begin_example
 mu init --my-address='<address>' --my-address='/<address regex>/' ...
-```
+#+end_example
